@@ -1,0 +1,146 @@
+/* =========================================================
+   ESTILOS PROPIOS - Cam Agency
+   Paleta (4 colores):  azul #0b3c5d | coral #ff6b57 | arena #fff8f0 | gris #333333
+   Fuentes (2): Georgia (títulos) y Arial (texto)
+   ========================================================= */
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333333;
+  background-color: #fff8f0;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: #0b3c5d;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #0b3c5d;
+}
+
+/* 4. :hover en los enlaces del menú */
+.nav-link:hover {
+  color: #ff6b57;
+}
+
+
+#hero {
+  background-color: #0b3c5d;
+  color: #fff8f0;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+#hero h1 {
+  color: #fff8f0;       
+}
+
+/* Títulos de sección (clase) */
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.btn-coral {
+  display: inline-block;
+  background-color: #ff6b57;
+  color: #ffffff;
+  padding: 10px 24px;
+  border: 2px solid #ff6b57;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+
+.btn-coral:hover {
+  background-color: #ffffff;
+  color: #ff6b57;
+}
+
+
+.destination-card {
+  border: 1px solid #0b3c5d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+
+.destination-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.call-to-action {
+  background-color: #ff6b57;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.call-to-action h2 {
+  color: #ffffff;
+}
+
+.call-to-action .btn-coral {
+  background-color: #0b3c5d;
+  border-color: #0b3c5d;
+}
+
+
+.lateral {
+  background-color: #ffffff;
+  border: 1px solid #0b3c5d;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.lateral img {
+  margin: 10px 0 15px 0;
+}
+
+.tabla-paquetes th {
+  background-color: #0b3c5d;
+  color: #ffffff;
+}
+
+
+.tabla-paquetes tbody tr:first-child td {
+  font-weight: bold;
+}
+
+
+.site-footer {
+  background-color: #0b3c5d;
+  color: #fff8f0;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+
+.site-footer p:first-child {
+  font-weight: bold;
+}
+
+.logo {
+  height: 35px;
+  width: auto;
+
+}
